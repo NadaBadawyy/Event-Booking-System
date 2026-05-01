@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "title": "Neon Nights Music Festival",
+    "category": "Music",
+    "date": "2024-06-15T20:00:00",
+    "location": "New York, NY",
+    "price": 85,
+    "image": "https://musicfestivalsnearme.app/images/neon-nights-2025.jpg?w=800&auto=format&fit=crop",
+    "description": "Experience the ultimate electronic music festival with top DJs and neon visuals. Join thousands of music lovers for a night of pure energy and rhythm.",
+    "ticketsAvailable": 150
+  },
+  {
+    "id": "2",
+    "title": "Tech Innovators Summit 2024",
+    "category": "Tech",
+    "date": "2024-07-10T09:00:00",
+    "location": "San Francisco, CA",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1540575861501-7cf05a4b125a?w=800&auto=format&fit=crop",
+    "description": "A gathering of the world's leading tech minds to discuss the future of AI, blockchain, and sustainable tech.",
+    "ticketsAvailable": 500
+  },
+  {
+    "id": "3",
+    "title": "Championship Basketball Finals",
+    "category": "Sports",
+    "date": "2024-06-20T18:30:00",
+    "location": "Chicago, IL",
+    "price": 120,
+    "image": "https://images.unsplash.com/photo-1504450758481-7338eba7524a?w=800&auto=format&fit=crop",
+    "description": "Witness the most intense basketball game of the season. Two giants clash for the ultimate title.",
+    "ticketsAvailable": 50
+  },
+  {
+    "id": "4",
+    "title": "Summer Food & Wine Expo",
+    "category": "Food",
+    "date": "2024-08-05T11:00:00",
+    "location": "Napa Valley, CA",
+    "price": 45,
+    "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&auto=format&fit=crop",
+    "description": "Indulge in the finest wines and gourmet dishes from world-renowned chefs. A sensory journey like no other.",
+    "ticketsAvailable": 200
+  },
+  {
+    "id": "5",
+    "title": "Art Basel Exhibition",
+    "category": "Art",
+    "date": "2024-09-12T10:00:00",
+    "location": "Miami, FL",
+    "price": 60,
+    "image": "https://cdn.artandobject.com/sites/default/files/styles/gallery_item/public/a1-printapprox21x14cmabp24publicinteractionsprgeneralihires-11.jpg?itok=py41e8rD?w=800&auto=format&fit=crop",
+    "description": "Explore contemporary artworks from established and emerging artists across the globe.",
+    "ticketsAvailable": 300
+  },
+  {
+    "id": "6",
+    "title": "Global Startup Pitch Night",
+    "category": "Business",
+    "date": "2024-06-25T19:00:00",
+    "location": "London, UK",
+    "price": 25,
+    "image": "https://th.bing.com/th/id/R.4c07719b75be24fa3ad7603c0aac3e33?rik=qe%2bvGSb1LfjLKw&pid=ImgRaw&r=0?w=800&auto=format&fit=crop",
+    "description": "Watch rising startups pitch their ideas to a panel of venture capitalists and industry experts.",
+    "ticketsAvailable": 100
+  },
+  {
+    "id": "7",
+    "title": "Zen & Yoga Retreat",
+    "category": "Wellness",
+    "date": "2024-07-22T08:00:00",
+    "location": "Sedona, AZ",
+    "price": 150,
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&auto=format&fit=crop",
+    "description": "Reconnect with your inner self in the heart of the red rocks. A weekend of meditation, yoga, and peace.",
+    "ticketsAvailable": 40
+  },
+  {
+    "id": "8",
+    "title": "Indie Film Premiere",
+    "category": "Film",
+    "date": "2024-08-30T21:00:00",
+    "location": "Los Angeles, CA",
+    "price": 35,
+    "image": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&auto=format&fit=crop",
+    "description": "Be the first to see the year's most anticipated independent film, followed by a Q&A with the director.",
+    "ticketsAvailable": 80
+  }
+]
